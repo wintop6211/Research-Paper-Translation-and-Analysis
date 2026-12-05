@@ -1,0 +1,3 @@
+interface:
+  display_name: "研报翻译解读"
+  short_description: "从文件、截图、网页或应用窗口读取研报，生成中文译文与可追溯导读"
